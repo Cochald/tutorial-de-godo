@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://dir44s6p72ko8"]
+
+[ext_resource type="PackedScene" uid="uid://huar0s7fxwa0" path="res://node_2d.tscn" id="1_br4oc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gw6c1"]
+size = Vector2(3929.5, 90)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_br4oc"]
+size = Vector2(510, 259)
+
+[node name="Nodasdsdaase2D" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1561, 622)
+shape = SubResource("RectangleShape2D_gw6c1")
+
+[node name="Node2D" parent="StaticBody2D/CollisionShape2D" instance=ExtResource("1_br4oc")]
+position = Vector2(-1097, -382)
+
+[node name="Area2D2" type="Area2D" parent="." groups=["hit_kill"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(1066, 451)
+shape = SubResource("RectangleShape2D_br4oc")
+
+[node name="Area2D" type="Area2D" parent="." groups=["Porta"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(832, 447)
+shape = SubResource("RectangleShape2D_br4oc")

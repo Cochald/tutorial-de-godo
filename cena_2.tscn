@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://f3q3e64lf5qq"]
+
+[ext_resource type="PackedScene" uid="uid://huar0s7fxwa0" path="res://node_2d.tscn" id="1_dw5i4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_guwck"]
+size = Vector2(2370, 20)
+
+[node name="cena2" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(626, 647)
+shape = SubResource("RectangleShape2D_guwck")
+
+[node name="PLayer" parent="StaticBody2D/CollisionShape2D" instance=ExtResource("1_dw5i4")]
+position = Vector2(-573, -179)
